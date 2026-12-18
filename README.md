@@ -87,7 +87,7 @@ Telegram‑ассистент с памятью: логирует диалоги
 
 Авто-обработка писем (IMAP): очистка от мусора и форматирование заявок в CRM.
 
-[Кейс в портфолио](https://servoskanyan.github.io/#email-processor) · Код по запросу
+[Кейс в портфолио](https://servoskanyan.github.io/#email-processor) · [Демонстрационный workflow](https://github.com/SerVoskanyan/n8n-demo-workflows)
 
 
 ### Lead PM: Global Brands
